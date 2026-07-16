@@ -1,0 +1,28 @@
+Hola :), como viste este es el otro, solo que, tu collage falta, que dijiste que eso vas a hacer :)
+la estructura de este proyecto está así, tu collage lo vas a poner en la carpeta que se llama "img"
+Aquí te muestro la estructura
+
+/merida-copia
+|
+|---/img
+|   |---escudo_merida.jpg
+|   |---instagram.png
+|   |---twitter.png
+|   |---youtube.png
+|   |---(Aquí pones tu collage)
+|
+|---/styles
+|   |---estilos.css
+|
+|------index.html
+
+Cuando abras el index.html, te tengo dejado un comentario donde vas a poner la imagen, está en la línea 17.
+Una vez que ya esté la imagen, solo falta subirlo a la web :)
+
+########################################################################################################################################
+Si no sabes cómo aquí te explico fácil y rápido :D (copia y pega el link, es un archivo PDF tranquis) ==> https://drive.google.com/file/d/1UuIdXCL9WiZ69tUMfCMwmU0-RylRuJeQ/view?usp=sharing
+
+OJO: ESTE ARCHIVO DE TEXTO NO LO SUBAS A LA WEB, NO AFECTA EN NADA, PERO SE VA VER MUY "OBVIO" QUE ALGUIEN MÁS LO HIZO, GUIÑO GUIÑO
+
+(puede servir para subir cualquier página :P)
+########################################################################################################################################
